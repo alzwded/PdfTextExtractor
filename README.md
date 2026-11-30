@@ -32,3 +32,5 @@ Install
 -------
 
 You can fetch release build from [GitHub Releases](https://github.com/alzwded/PdfTextExtractor/releases).
+
+Alternatively, you can build from source.
