@@ -27,3 +27,8 @@ Screenshots
 ![extraction finished, stats](./screenshots/ExtractedStats.jpg)
 
 ![extraction finished, per page preview](./screenshots/ExtractedPagePreview.jpg)
+
+Install
+-------
+
+You can fetch release build from [GitHub Releases](https://github.com/alzwded/PdfTextExtractor/releases).
