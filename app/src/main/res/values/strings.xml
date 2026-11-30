@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">PDF Text Extractor</string>
+    <string name="about_title">About PDF Text Extractor</string>
+    <string name="back">Back</string>
+    <string name="contact_us">Contact Support</string>
+    <string name="github_repository">GitHub Repository</string>
+    <string name="dump_logs">Export App Logs</string>
+    <string name="license" translatable="false">License &amp; Attributions</string>
+    <string name="license_text" translatable="false">PDF Text Extractor\nCopyright (c) 2026 Vlad Meșco\n\nThis application is released under the BSD 2-Clause License:\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL_SECTION, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n----------------------------------------\n\nAttributions:\n\nPDFBox Android\nCopyright (c) Tom Roush\nLicensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at:\nhttp://www.apache.org/licenses/LICENSE-2.0\nhttps://github.com/TomRoush/PdfBox-Android</string>
+    <string name="logs_exported_successfully">Logs exported successfully</string>
+    <string name="failed_to_export_logs">Failed to export logs</string>
+    <string name="write_external_permission_required">Permission required to save log file</string>
+
+    <string name="open_another_pdf">Open PDF</string>
+    <string name="export_txt">Export .TXT</string>
+    <string name="pages">Pages</string>
+    <string name="words">Words</string>
+    <string name="chars">Chars</string>
+    <string name="formatting_options">Formatting Rules</string>
+    <string name="page_headers">Headers</string>
+    <string name="fix_hyphens">Fix Hyphens</string>
+    <string name="clean_whitespace">Clean Spaces</string>
+    <string name="idle_title">Offline PDF Text Extractor</string>
+    <string name="idle_subtitle">Select a digital PDF document from local storage to extract, sanitize, and reconstruct spatial layout text.</string>
+    <string name="select_pdf_file">Select PDF File</string>
+    <string name="extracting_text">Extracting PDF text...</string>
+    <string name="scanned_pdf_warning">Notice: Limited text detected. This document appears to consist of scanned images. Vector text extraction cannot process non-OCR image data.</string>
+    <string name="error_title">Extraction Error</string>
+    <string name="try_again">Try Again</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Window titles per app state (also announced by TalkBack on transition) -->
+    <string name="window_title_processing">Extracting text…</string>
+    <string name="window_title_done">Extraction complete – ready to export</string>
+    <string name="window_title_error">Extraction error</string>
+
+    <!-- Page preview expansion (accessibility) -->
+    <string name="a11y_expand_page">Expand page text</string>
+    <string name="a11y_collapse_page">Collapse page text</string>
+    <string name="a11y_state_collapsed">Collapsed</string>
+    <string name="a11y_state_expanded">Expanded</string>
+</resources>

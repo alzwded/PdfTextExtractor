@@ -1,0 +1,1 @@
+Initial release of a very simple PDF text extractor.

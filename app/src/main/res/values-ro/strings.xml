@@ -1,0 +1,39 @@
+<resources>
+    <string name="about_title">Despre PDF Text Extractor</string>
+    <string name="back">Înapoi</string>
+    <string name="contact_us">Contactează-ne</string>
+    <string name="github_repository">GitHub Repository</string>
+    <string name="dump_logs">Exportă jurnalul aplicației</string>
+    <string name="logs_exported_successfully">Jurnalul a fost exportat cu succes</string>
+    <string name="failed_to_export_logs">Exportarea jurnalului a eșuat</string>
+    <string name="write_external_permission_required">Permisiune necesară pentru salvarea fișierului de jurnal</string>
+
+    <string name="open_another_pdf">Deschide PDF</string>
+    <string name="export_txt">Exportă .TXT</string>
+    <string name="pages">Pagini</string>
+    <string name="words">Cuvinte</string>
+    <string name="chars">Caractere</string>
+    <string name="formatting_options">Reguli de formatare</string>
+    <string name="page_headers">Anteturi</string>
+    <string name="fix_hyphens">Corectează cratimele</string>
+    <string name="clean_whitespace">Curăță spațiile</string>
+    <string name="idle_title">Extractor de text PDF offline</string>
+    <string name="idle_subtitle">Selectează un document PDF din memoria internă pentru a extrage, curăța și reconstrui textul.</string>
+    <string name="select_pdf_file">Selectează fișierul PDF</string>
+    <string name="extracting_text">Se extrage textul PDF...</string>
+    <string name="scanned_pdf_warning">Atenție: S-a detectat o cantitate limitată de text. Acest document pare să fie alcătuit din imagini scanate. Extracția de text vectorial nu poate procesa date de imagine fără OCR.</string>
+    <string name="error_title">Eroare de extracție</string>
+    <string name="try_again">Încearcă din nou</string>
+    <string name="cancel">Anulare</string>
+
+    <!-- Titluri de fereastră pentru fiecare stare (anunțate și de TalkBack la tranziție) -->
+    <string name="window_title_processing">Se extrage textul…</string>
+    <string name="window_title_done">Extracție finalizată – gata de export</string>
+    <string name="window_title_error">Eroare de extracție</string>
+
+    <!-- Extinderea previzualizării paginii (accesibilitate) -->
+    <string name="a11y_expand_page">Extinde textul paginii</string>
+    <string name="a11y_collapse_page">Restrânge textul paginii</string>
+    <string name="a11y_state_collapsed">Restrâns</string>
+    <string name="a11y_state_expanded">Extins</string>
+</resources>
